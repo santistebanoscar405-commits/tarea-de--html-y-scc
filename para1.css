@@ -1,0 +1,13 @@
+  body{
+    text-align: center;
+    color:rgb(226, 226, 226);
+    
+    background: url('QUEQUE.JPG') no-repeat center  / cover;
+   height: 100vh; 
+}
+
+  button {
+    background: #2f45c2; /* Color de fondo */
+    color: rgb(209, 248, 255);  
+} 
+   
