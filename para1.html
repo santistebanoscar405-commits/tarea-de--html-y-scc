@@ -13,22 +13,28 @@
   <h1>PARA</h1>
   <p>Responde estas 5 preguntas:</p>
    <p class="pregunta">¿Existe (PARA) en pseint?</p>
-       <button class="btn" onclick="verificar('VERDADERO','VERDADERO')">A) VERDADERO </button>
-       <button class="btn" onclick="verificar('FALSO','VERDADERO')">B) FALSO </button>
-       <p class="pregunta">¿Existe Css?</p>
-       <button class="btn" onclick="verificar('VERDADERO','FALSO')">A) VERDADERO </button>
-       <button class="btn" onclick="verificar('FALSO','VERDADERO')">B) FALSO</button>
-       <p class="pregunta">¿Existe un (Para) en arduino?</p>
-       <button class="btn" onclick="verificar('VERDADERO','FALSO')">A) VERDADEROr</button>
-       <button class="btn" onclick="verificar('FALSO','FALSO')">B) FALSO</button>
-       <p class="pregunta">¿Existe un algoritmo en Pseint?</p>
-       <button class="btn" onclick="verificar('VERDADERO','VERDADERO')">A) VERDADERO</button>
-       <button class="btn" onclick="verificar('FALSO','VERDADERO')">B) FALSO</button>
-       <p class="pregunta">¿Existe Softaware y Hardware en computadoras?</p>
-       <button class="btn" onclick="verificar('VERDADERO','VERDADERO')">A) VERDADERO</button>
-       <button class="btn" onclick="verificar('FALSO','VERDADERO')">B) FALSO </button>
-       <h1></h1>
-       <button onclick="window.location.href= 'pagina inicio.html'">Ir a la pagina de inicio </button>
+     <label><input type="radio" name="p1" value="A"> A) VERDADERO</label>
+  <label><input type="radio" name="p1" value="B"> B) FALSO</label>
+
+  <p>¿Existe Css?</p>
+  <label><input type="radio" name="p2" value="A"> A) VERDADERO</label>
+  <label><input type="radio" name="p2" value="B"> B) FALSO</label>
+
+  <p>¿Existe un (Para) en arduino?</p>
+  <label><input type="radio" name="p3" value="A"> A) VERDADERO</label>
+  <label><input type="radio" name="p3" value="B"> B) FALSO</label>
+
+  <p>¿Existe un algoritmo en Pseint?</p>
+  <label><input type="radio" name="p4" value="A"> A) VERDADERO</label>
+  <label><input type="radio" name="p4" value="B"> B) FALSO</label>
+    <p>¿Existe Softaware y Hardware en computadoras?</p>
+  <label><input type="radio" name="p5" value="A"> A) VERDADERO</label>
+  <label><input type="radio" name="p5" value="B"> B) FALSO</label>
+
+  <br><br>
+  <button onclick="calcular()">Verificar respuestas</button>
+  <br><br>
+<button onclick="window.location.href= 'pagina inicio.html'">Ir a la pagina de inicio </button>
       
    </div>  
 
